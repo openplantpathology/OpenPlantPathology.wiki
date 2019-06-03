@@ -8,9 +8,11 @@ The website can be built locally using the following steps.
 
 2. Make sure the Google API key is present in your .Renviron file.
 
-	* `usethis::edit_r_environ()`
+	1. `usethis::edit_r_environ()`
 
-	* GOOGLE_API_KEY=****************************
+	2. GOOGLE_API_KEY=****************************
+
+	3. Save .Renviron file
 
 2. Knit the directory file locally so you have a .html file in /static/directory for the site to copy to /public when building.
 
