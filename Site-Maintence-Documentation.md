@@ -1,4 +1,4 @@
-<https://www.openplantpathology.org/> is hosted with [Netlify](https://www.netlify.com/0) and built using [Hugo](https://gohugo.io/) on Travis-ci[https://travis-ci.org/].
+<https://www.openplantpathology.org/> is hosted with [Netlify](https://www.netlify.com/) and built using [Hugo](https://gohugo.io/) on [Travis-ci](https://travis-ci.org/).
 
 ## Local Builds for Checking
 
