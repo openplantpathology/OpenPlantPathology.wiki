@@ -37,8 +37,7 @@ Travis-ci will build the site using the instructions in [.travis.yml](https://gi
 6. When it is successful, Travis-ci will give you a link. Scroll to the bottom of the logs and click on the `>` to the left of `deploy.sh`. When that expands a preview link will be shown like this:
 	> `Live Draft URL: https://5cf2717950bdac6b123abf33--openplantpathology.netlify.com`
 
-Copy and paste that to view the new changes on Netlify.
-For an example, visit this previous build, <https://travis-ci.org/openplantpathology/OpenPlantPathology/builds/540079458>.
+	Copy and paste that to view the new changes on Netlify. For an example, visit this previous build, <https://travis-ci.org/openplantpathology/OpenPlantPathology/builds/540079458>.
 
 7. When you are happy with the changes, merge with `master` and push changes.
 
