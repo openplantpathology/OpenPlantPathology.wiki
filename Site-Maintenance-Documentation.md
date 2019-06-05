@@ -4,9 +4,11 @@
 
 The website can be built locally using the following steps.
 
-1. Check the [DESCRIPTION](https://github.com/openplantpathology/OpenPlantPathology/blob/master/DESCRIPTION) file and make sure that all of the `DEPENDS` libraries are installed on your machine. Check the `REMOTES` field for any that aren't on CRAN, _e.g._ *klippy*.
+1. Check out the `devel` branch in Git. Strive to keep this branch ahead of or even with `master`. Make any changes here first, then merge with `master`.
 
-2. Make sure the Google API key is present in your .Renviron file.
+2. Check the [DESCRIPTION](https://github.com/openplantpathology/OpenPlantPathology/blob/master/DESCRIPTION) file and make sure that all of the `DEPENDS` libraries are installed on your machine. Check the `REMOTES` field for any that aren't on CRAN, _e.g._ *klippy*.
+
+3. Make sure the Google API key is present in your .Renviron file.
 
 	1. `usethis::edit_r_environ()`
 
@@ -14,9 +16,9 @@ The website can be built locally using the following steps.
 
 	3. Save .Renviron file
 
-2. Knit the directory file locally so you have a .html file in /static/directory for the site to copy to /public when building.
+4. Knit the directory file locally so you have a .html file in /static/directory for the site to copy to /public when building.
 
-3. Build the site using `blogdown::serve_site()`
+4. Build the site using `blogdown::serve_site()`
 
 ## Travis Builds for Checking Changes on Devel
 
@@ -43,10 +45,12 @@ Travis-ci will build the site using the instructions in [.travis.yml](https://gi
 
 ## Travis Builds for Deploying the Site on Master
 
-1. Merge changes from `devel`.
+1. Check out `master` branch from Git.
 
-2. Push to GitHub.
+2. Merge changes from `devel`, `git merge devel master`
 
-3. ????
+3. Push to GitHub.
 
-4. Profit!
+4. ????
+
+5. Profit!
